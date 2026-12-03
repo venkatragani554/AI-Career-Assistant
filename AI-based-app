@@ -1,0 +1,173 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Career Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <h2>🚀 CareerAI</h2>
+
+        <nav>
+            <a href="#dashboard">🏠 Dashboard</a>
+            <a href="#resume">📄 Resume Analyzer</a>
+            <a href="#jobs">💼 Job Recommendations</a>
+            <a href="#skills">🧠 Skill Analysis</a>
+            <a href="#history">📊 History</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>AI Career Assistant</p>
+            <small>Build your future with AI</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>AI Career Assistant</h1>
+                <p>Analyze your skills. Discover your opportunities.</p>
+            </div>
+            <div class="avatar">CA</div>
+        </header>
+
+        <section id="dashboard">
+
+            <div class="welcome">
+                <h2>Welcome to Your Career Dashboard 👋</h2>
+                <p>Find the right job based on your skills and experience.</p>
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <span>📄</span>
+                    <h3 id="resumeStatus">Not uploaded</h3>
+                    <p>Resume Status</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>🧠</span>
+                    <h3 id="totalSkills">0</h3>
+                    <p>Skills Identified</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>💼</span>
+                    <h3 id="totalJobs">0</h3>
+                    <p>Jobs Available</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>📈</span>
+                    <h3 id="averageScore">0%</h3>
+                    <p>Best Job Match</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="resume" class="panel">
+
+            <h2>📄 Resume Analyzer</h2>
+            <p>Upload your resume in PDF format.</p>
+
+            <div class="upload-area">
+                <input type="file" id="resumeFile" accept=".pdf">
+
+                <label for="resumeFile">
+                    <span>📂</span>
+                    <strong>Choose Resume PDF</strong>
+                    <small>Maximum file size: 5 MB</small>
+                </label>
+
+                <p id="fileName">No file selected</p>
+            </div>
+
+            <button id="analyzeButton">
+                Analyze My Resume
+            </button>
+
+            <p id="errorMessage" class="error"></p>
+
+        </section>
+
+        <section id="jobs" class="panel">
+
+            <h2>💼 Job Matching</h2>
+            <p>Enter a job description to calculate your compatibility.</p>
+
+            <textarea
+                id="jobDescription"
+                placeholder="Paste your job description here..."
+            ></textarea>
+
+            <button id="matchButton">
+                Calculate Job Matching Score
+            </button>
+
+            <div id="matchResult"></div>
+
+        </section>
+
+        <section id="skills" class="panel">
+
+            <h2>🧠 Your Skills</h2>
+
+            <div id="skillsResult">
+                Upload and analyze your resume to identify your skills.
+            </div>
+
+        </section>
+
+        <section id="recommendations" class="panel">
+
+            <h2>⭐ Recommended Jobs</h2>
+
+            <div id="jobRecommendations">
+                Analyze your resume to get job recommendations.
+            </div>
+
+        </section>
+
+        <section id="history" class="panel">
+
+            <div class="section-heading">
+                <h2>📊 Analysis History</h2>
+                <button id="clearHistory" class="secondary-button">
+                    Clear History
+                </button>
+            </div>
+
+            <div id="historyResult">
+                No previous analysis.
+            </div>
+
+        </section>
+
+        <footer>
+            <p>AI Career Assistant | HTML, CSS & JavaScript</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
